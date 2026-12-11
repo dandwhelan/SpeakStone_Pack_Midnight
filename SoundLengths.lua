@@ -297,6 +297,7 @@ SpeakStoneSoundLengths_Pack_Midnight = {
     ["86770_completion.ogg"] = 6.40,
     ["86770_description.ogg"] = 17.01,
     ["86770_progress.ogg"] = 1.34,
+    ["86770_progress_npc236896.ogg"] = 1.56,
     ["86780_completion.ogg"] = 7.28,
     ["86780_description.ogg"] = 19.04,
     ["86780_progress.ogg"] = 1.92,
