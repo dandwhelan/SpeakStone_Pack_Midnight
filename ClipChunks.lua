@@ -3,6 +3,7 @@
 -- add-on (6.1.1+) plays them back to back, and Resume starts the part it was paused in.
 local addonName = ...
 local C = {
+["100134_description"]="1464",
 ["84442_description"]="1290,2716",
 ["84687_description"]="987",
 ["85151_description"]="1341",
@@ -1406,6 +1407,7 @@ local C = {
 ["96746_description"]="1338",
 ["96809_description"]="636,1872",
 ["96995_description"]="1354",
+["97000_completion"]="1205",
 ["97016_description"]="1478",
 ["97026_description"]="1190",
 ["97031_completion"]="883,2089",
